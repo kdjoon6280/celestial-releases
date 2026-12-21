@@ -1,8 +1,8 @@
 {
-  "versionName": "0.1.4",
-  "versionCode": 5,
+  "versionName": "0.1.5",
+  "versionCode": 6,
   "packageId": "com.djgs.celestial",
   "apkFileName": "Celestial.apk",
-  "size": 8172475,
-  "sha256": "54b1e19927b31e0ca230057de5c9211113bce5dd4704da7cabe5664b4304a07d"
+  "size": 8172715,
+  "sha256": "461b94cbf8f4bd085f19a76aa68252e005ffbf7f379357131f0ec816ea8123cd"
 }
